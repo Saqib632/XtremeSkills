@@ -1,0 +1,138 @@
+.navbar {
+    background-color: #41499e;
+    height: auto;
+    min-height: 120px;
+    width: 1512;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(16px, 3vw, 24px);
+}
+
+.nav-content {
+    width: 100%;
+    max-width: 1280px;
+    height: auto;
+    min-height: 88px;
+    border-radius: clamp(35px, 5vw, 70px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: white;
+    display: flex;
+    align-items: center;
+    padding: clamp(12px, 2vw, 20px);
+    gap: clamp(16px, 3vw, 32px);
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.logo {
+    height: clamp(32px, 4vw, 48px);
+    width: auto;
+    max-width: 226px;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 100%;
+    width: auto;
+}
+
+.list {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    justify-content: center;
+    margin-right: 80px;
+}
+
+.list ul {
+    list-style: none;
+    display: flex;
+    gap: clamp(16px, 3vw, 32px);
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.list ul li {
+    cursor: pointer;
+}
+
+.list ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    font-size: clamp(14px, 1.5vw, 16px);
+    line-height: 1.5;
+    transition: color 0.3s ease-in-out;
+}
+
+.list ul li a:hover {
+    color: #ff9700;
+}
+
+.buttons {
+    display: flex;
+    gap: clamp(8px, 1.5vw, 12px);
+    align-items: center;
+}
+
+.buttons button {
+    padding: clamp(8px, 1.5vw, 12px) clamp(12px, 2vw, 18px);
+    height: auto;
+    min-height: 40px;
+    border-radius: clamp(20px, 3vw, 40px);
+    font-weight: 600;
+    font-size: clamp(14px, 1.5vw, 16px);
+    line-height: 1.5;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.one {
+    background-color: white;
+    border: 1px solid #d0d5dd;
+    display: none;
+}
+
+.one:hover {
+    background-color: #f9fafb;
+    border-color: #98a2b3;
+}
+
+.two {
+    background-color: #ff9700;
+    border: none;
+    color: black;
+   
+}
+.two a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.two:hover {
+    background-color: #e68a00;
+}
+
+@media (max-width: 768px) {
+    .nav-content {
+        padding: 12px;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .list ul {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .buttons {
+        width: 100%;
+        justify-content: center;
+    }
+}
